@@ -7,8 +7,7 @@ and which are derived from data provided by the Nevada Department of Education.
 The contents of all data sets utilized by the SchoolView interactive visualization tool follow from the individual student records
 provided by the Nevada Department of Education for SGP analysis. From that individual, a total of 15 tables are required to be created/updated each year for SchoolView interactive visualization tool:
 
-The following 12 tables are produced using the ```outputSGP``` command from the [SGP Package](http://www.sgp.io) using the
-```output.type="SchoolView"``` option.
+The following 12 tables are produced using the ```outputSGP``` command from the [SGP Package](http://www.sgp.io) using the ```output.type="SchoolView"``` option.
 
 1. __STUDENT_GROWTH__
 2. __DISTRICT__
@@ -22,3 +21,16 @@ The following 12 tables are produced using the ```outputSGP``` command from the 
 10. __SCHOOL_GRADE__
 11. __SCHOOL_STUDENTGROUP__
 12. __KEY_VALUE_LOOKUP__
+
+In addition, 5 tables are produced using Nevada Department of Education data that contain meta-data associated with the Schools,
+Districts, and the state education system.
+
+1. __SCHOOL_DATA__
+2. __SCHOOL_DATA_ANNUAL__
+3. __DISTRICT_DATA__
+4. __DISTRICT_DATA_ANNUAL__
+5. __KEY_VALUE_LOOKUP__
+
+NOTE: The __KEY_VALUE_LOOKUP__ table combined data exported from both the [SGP Package](http://www.sgp.io) as well as meta-data
+needed for the application to function. In most years, data needed for the last 5 tables involves minor modification of data used
+in prior years.
