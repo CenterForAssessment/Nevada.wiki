@@ -4,8 +4,8 @@ statewide. The SchoolView visualizations utilize more data than are exported fro
 This page details the process by which data is produced and which data files are produced by the [SGP Package](http://www.sgp.io)
 and which are derived from data provided by the Nevada Department of Education.
 
-The contents of all data sets utilized by the SchoolView interactive visualization tool follow from the individual student records
-provided by the Nevada Department of Education for SGP analysis. From that individual, a total of 15 tables are required to be created/updated each year for SchoolView interactive visualization tool:
+The contents of _all_ data sets utilized by the SchoolView interactive visualization tool follow from the individual student records
+provided by the Nevada Department of Education for SGP analysis. From that individual, a total of 16 tables are required to be created/updated each year for SchoolView interactive visualization tool:
 
 The following 12 tables are produced using the ```outputSGP``` command from the [SGP Package](http://www.sgp.io) using the ```output.type="SchoolView"``` option.
 
@@ -31,6 +31,15 @@ Districts, and the state education system.
 4. __DISTRICT_DATA_ANNUAL__
 5. __KEY_VALUE_LOOKUP__
 
-NOTE: The __KEY_VALUE_LOOKUP__ table combined data exported from both the [SGP Package](http://www.sgp.io) as well as meta-data
+NOTE: The __KEY_VALUE_LOOKUP__ table combines data exported from both the [SGP Package](http://www.sgp.io) as well as meta-data
 needed for the application to function. In most years, data needed for the last 5 tables involves minor modification of data used
 in prior years.
+
+Generation of the tables utilize the following steps:
+
+1. Receive individual student level data from Nevada Department of Education for current year.
+2. Perform [[Data Preparation|Data-Preparation#wiki-Data-Preparation]] on the data in preparation for analyses using the
+[SGP Package](http://www.sgp.io)
+3. Perform [[Data Analysis|Data-Analysis#wiki-Data-Analysis]] on the data including output of the data in the SchoolView format.
+4. Modify tables for __SCHOOL_DATA__, __SCHOOL_DATA_ANNUAL__, __DISTRICT_DATA__, __DISTRICT_DATA_ANNUAL__ so that all Districts
+and Schools present in the __SCHOOL__ and __DISTRICT__ tables are present and correct. 
