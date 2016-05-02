@@ -41,5 +41,6 @@ Generation of the tables utilize the following steps:
 2. Perform [[Data Preparation|Data-Preparation#wiki-Data-Preparation]] on the data in preparation for analyses using the
 [SGP Package](http://www.sgp.io)
 3. Perform [[Data Analysis|Data-Analysis#wiki-Data-Analysis]] on the data including output of the data in the SchoolView format.
-4. Modify tables for __SCHOOL_DATA__, __SCHOOL_DATA_ANNUAL__, __DISTRICT_DATA__, __DISTRICT_DATA_ANNUAL__ so that all Districts
-and Schools present in the __SCHOOL__ and __DISTRICT__ tables are present and correct. 
+4. Modify tables (NOTE: Data for this is __NOT__ contained in individual level data and must be done by someone at the
+Nevada Department of Education) for __SCHOOL_DATA__, __SCHOOL_DATA_ANNUAL__, __DISTRICT_DATA__, __DISTRICT_DATA_ANNUAL__ so
+that all Districts and Schools present in the __SCHOOL__ and __DISTRICT__ tables are present and correct. 
